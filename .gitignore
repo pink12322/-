@@ -1,0 +1,30 @@
+# Keil 编译输出目录
+Objects/
+Listings/
+
+# 编译生成文件
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.dep
+*.crf
+*.htm
+*.build_log.htm
+
+# Keil 用户个人配置
+*.uvopt
+*.uvoptx
+*.uvguix.*
+*.uvgui.*
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+*~
